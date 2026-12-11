@@ -3,6 +3,15 @@
 ## Recent Merged Pull Requests
 
 <!-- RECENT_PRS_START -->
+- [yuankunzhang/charming](https://github.com/yuankunzhang/charming)\
+  |-- [ee14149](https://github.com/yuankunzhang/charming/commit/ee1414907f28d79efdb410494cd89f5965f7c278) · chore: prepare Charming 0.7.0 (#232) · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-10\
+  |-- [#232](https://github.com/yuankunzhang/charming/pull/232) · chore: prepare Charming 0.7.0 · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-12-10\
+  |-- [#233](https://github.com/yuankunzhang/charming/pull/233) · ci: avoid repeating verified Charming builds · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-12-10\
+  |-- [3cf373f](https://github.com/yuankunzhang/charming/commit/3cf373f94ab4879621e3a6f95cc063f8e78068a7) · ci: avoid repeating verified Charming builds (#233) · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-10\
+  |-- [827206e](https://github.com/yuankunzhang/charming/commit/827206e0ce927e6d8470b3192b7617bc59ee3718) · feat!: migrate to ECharts 6.1 (#231) · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-11-05\
+  |-- [#231](https://github.com/yuankunzhang/charming/pull/231) · feat!: migrate to ECharts 6.1 · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-11-05\
+  |-- [more PRs...](https://github.com/yuankunzhang/charming/pulls?q=is%3Apr+author%3Abioinformatist+is%3Amerged)\
+  '-- [repository history...](https://github.com/yuankunzhang/charming/commits)
 - [Yazelix](https://github.com/Yazelix)\
   |-- [eon](https://github.com/Yazelix/eon)\
   |   |-- [#14](https://github.com/Yazelix/eon/pull/14) · Clarify Stop, temporary popups and archive reuse for slice 2b recovery · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-12-01\
@@ -31,17 +40,9 @@
   |-- [a7dd070](https://github.com/boquila/montgomery/commit/a7dd0705e422c0c235cee315e14f72552824bab3) · fix: avoid undefined CIoU aspect gradients for zero-sized boxes (#16) · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-11-18\
   |-- [#13](https://github.com/boquila/montgomery/pull/13) · fix: update Burn GPU stack for batch-one backward · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-11-14\
   '-- [repository history...](https://github.com/boquila/montgomery/commits)
-- [yuankunzhang/charming](https://github.com/yuankunzhang/charming)\
-  |-- [827206e](https://github.com/yuankunzhang/charming/commit/827206e0ce927e6d8470b3192b7617bc59ee3718) · feat!: migrate to ECharts 6.1 (#231) · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-11-05\
-  |-- [#231](https://github.com/yuankunzhang/charming/pull/231) · feat!: migrate to ECharts 6.1 · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-11-05\
-  |-- [954bda9](https://github.com/yuankunzhang/charming/commit/954bda9d4d4632702522c68fc2d90c1a3ebdcfe6) · feat!: add color callbacks, rich axis labels and DataZoom options · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-11-04\
-  |-- [76638c9](https://github.com/yuankunzhang/charming/commit/76638c9c1237c24a5ae72933d0fc83ac8a2161b4) · feat!: unify JavaScript source and rendering conversion (#230) · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-11-04\
-  |-- [#230](https://github.com/yuankunzhang/charming/pull/230) · Unify JavaScript source storage and rendering conversion · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-11-04\
-  |-- [#229](https://github.com/yuankunzhang/charming/pull/229) · ci: unify checks and migrate to a flake devShell · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-10-31\
-  '-- [repository history...](https://github.com/yuankunzhang/charming/commits)
 - [stablyai/orca#7764](https://github.com/stablyai/orca/pull/7764) · Fix SSH fallback worktree paths for origin/main · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-07-24
 
-_Last updated: 2026-12-10 02:57 UTC_
+_Last updated: 2026-12-11 05:49 UTC_
 _Rendered by [recent-merged-pr](https://github.com/bioinformatist/recent-merged-pr)._
 <!-- RECENT_PRS_END -->
 
