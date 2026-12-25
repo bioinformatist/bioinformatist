@@ -3,6 +3,15 @@
 ## Recent Merged Pull Requests
 
 <!-- RECENT_PRS_START -->
+- [yuankunzhang/charming](https://github.com/yuankunzhang/charming)\
+  |-- [655744b](https://github.com/yuankunzhang/charming/commit/655744b9997bf57e74d61aef8bfcd6e9a332de75) · Preserve visual map end labels when exporting chart options (#234) · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-25\
+  |-- [1e504c4](https://github.com/yuankunzhang/charming/commit/1e504c43d0e28d191fccd849f61edaf289ae1f92) · Add pad_angle option to pie chart (#223) · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-25\
+  |-- [#238](https://github.com/yuankunzhang/charming/pull/238) · Separate WASM rendering from live chart instance operations · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-12-25\
+  |-- [501a88e](https://github.com/yuankunzhang/charming/commit/501a88edf1059dc0ba5c65cb8efb772fe7c70ae3) · Separate WASM rendering from live chart instance operations (#238) · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-25\
+  |-- [#232](https://github.com/yuankunzhang/charming/pull/232) · chore: prepare Charming 0.7.0 · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-12-10\
+  |-- [#233](https://github.com/yuankunzhang/charming/pull/233) · ci: avoid repeating verified Charming builds · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-12-10\
+  |-- [more PRs...](https://github.com/yuankunzhang/charming/pulls?q=is%3Apr+author%3Abioinformatist+is%3Amerged)\
+  '-- [repository history...](https://github.com/yuankunzhang/charming/commits)
 - [eonterm/eon](https://github.com/eonterm/eon)\
   |-- [b0e3f4e](https://github.com/eonterm/eon/commit/b0e3f4e8106682bf12309a235157bd0e906b61aa) · fix(nix): run each Venus package test in its own process (eon-w7pht) · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-24\
   |-- [#14](https://github.com/eonterm/eon/pull/14) · Clarify Stop, temporary popups and archive reuse for slice 2b recovery · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-12-01\
@@ -12,15 +21,6 @@
   |-- [#11](https://github.com/eonterm/eon/pull/11) · fix(test): pin harness tools and remove Orbit FHS assumptions · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-11-18\
   |-- [more PRs...](https://github.com/eonterm/eon/pulls?q=is%3Apr+author%3Abioinformatist+is%3Amerged)\
   '-- [repository history...](https://github.com/eonterm/eon/commits)
-- [yuankunzhang/charming](https://github.com/yuankunzhang/charming)\
-  |-- [ee14149](https://github.com/yuankunzhang/charming/commit/ee1414907f28d79efdb410494cd89f5965f7c278) · chore: prepare Charming 0.7.0 (#232) · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-10\
-  |-- [#232](https://github.com/yuankunzhang/charming/pull/232) · chore: prepare Charming 0.7.0 · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-12-10\
-  |-- [#233](https://github.com/yuankunzhang/charming/pull/233) · ci: avoid repeating verified Charming builds · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-12-10\
-  |-- [3cf373f](https://github.com/yuankunzhang/charming/commit/3cf373f94ab4879621e3a6f95cc063f8e78068a7) · ci: avoid repeating verified Charming builds (#233) · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-10\
-  |-- [827206e](https://github.com/yuankunzhang/charming/commit/827206e0ce927e6d8470b3192b7617bc59ee3718) · feat!: migrate to ECharts 6.1 (#231) · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-11-05\
-  |-- [#231](https://github.com/yuankunzhang/charming/pull/231) · feat!: migrate to ECharts 6.1 · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-11-05\
-  |-- [more PRs...](https://github.com/yuankunzhang/charming/pulls?q=is%3Apr+author%3Abioinformatist+is%3Amerged)\
-  '-- [repository history...](https://github.com/yuankunzhang/charming/commits)
 - [boquila/montgomery](https://github.com/boquila/montgomery)\
   |-- [#18](https://github.com/boquila/montgomery/pull/18) · Disable Vulkan backend selection on wasm32 · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-11-23\
   |-- [7938161](https://github.com/boquila/montgomery/commit/793816147307a13d8be64aba190b1307131c514e) · Disable Vulkan backend selection on wasm32 (#18) · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-11-23\
@@ -42,7 +42,7 @@
       '-- [more PRs...](https://github.com/Yazelix/nova/pulls?q=is%3Apr+author%3Abioinformatist+is%3Amerged)
 - [stablyai/orca#7764](https://github.com/stablyai/orca/pull/7764) · Fix SSH fallback worktree paths for origin/main · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-07-24
 
-_Last updated: 2026-12-25 05:56 UTC_
+_Last updated: 2026-12-25 18:42 UTC_
 _Rendered by [recent-merged-pr](https://github.com/bioinformatist/recent-merged-pr)._
 <!-- RECENT_PRS_END -->
 
