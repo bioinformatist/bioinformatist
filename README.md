@@ -3,6 +3,15 @@
 ## Recent Merged Pull Requests
 
 <!-- RECENT_PRS_START -->
+- [eonterm/eon](https://github.com/eonterm/eon)\
+  |-- [cd7ab7d](https://github.com/eonterm/eon/commit/cd7ab7dfcfd4c914d5c84132b8f9343c5da50daf) · fix(nix): let plain Cargo tests find Fontconfig in the dev shell (eon… · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-28\
+  |-- [b0e3f4e](https://github.com/eonterm/eon/commit/b0e3f4e8106682bf12309a235157bd0e906b61aa) · fix(nix): run each Venus package test in its own process (eon-w7pht) · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-24\
+  |-- [#14](https://github.com/eonterm/eon/pull/14) · Clarify Stop, temporary popups and archive reuse for slice 2b recovery · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-12-01\
+  |-- [569f3f2](https://github.com/eonterm/eon/commit/569f3f298627d381336f61305d91e9eb300c87a4) · docs: clarify same-boot recovery ordering for slice 2b · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-01\
+  |-- [#12](https://github.com/eonterm/eon/pull/12) · Keep one latest release runtime pin per platform · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-11-19\
+  |-- [#11](https://github.com/eonterm/eon/pull/11) · fix(test): pin harness tools and remove Orbit FHS assumptions · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-11-18\
+  |-- [more PRs...](https://github.com/eonterm/eon/pulls?q=is%3Apr+author%3Abioinformatist+is%3Amerged)\
+  '-- [repository history...](https://github.com/eonterm/eon/commits)
 - [yuankunzhang/charming](https://github.com/yuankunzhang/charming)\
   |-- [9805e1e](https://github.com/yuankunzhang/charming/commit/9805e1eca9eb4141566614c490ea53c5d7c4d2ee) · add missing candlestick parameters (#206) · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-26\
   |-- [20091ed](https://github.com/yuankunzhang/charming/commit/20091ed9edc453d9a93d9b295ecbece6eacd76fb) · Fix: Support deserialising additional valid chart options  (#222) · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-26\
@@ -12,15 +21,6 @@
   |-- [#233](https://github.com/yuankunzhang/charming/pull/233) · ci: avoid repeating verified Charming builds · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-12-10\
   |-- [more PRs...](https://github.com/yuankunzhang/charming/pulls?q=is%3Apr+author%3Abioinformatist+is%3Amerged)\
   '-- [repository history...](https://github.com/yuankunzhang/charming/commits)
-- [eonterm/eon](https://github.com/eonterm/eon)\
-  |-- [b0e3f4e](https://github.com/eonterm/eon/commit/b0e3f4e8106682bf12309a235157bd0e906b61aa) · fix(nix): run each Venus package test in its own process (eon-w7pht) · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-24\
-  |-- [#14](https://github.com/eonterm/eon/pull/14) · Clarify Stop, temporary popups and archive reuse for slice 2b recovery · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-12-01\
-  |-- [569f3f2](https://github.com/eonterm/eon/commit/569f3f298627d381336f61305d91e9eb300c87a4) · docs: clarify same-boot recovery ordering for slice 2b · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-01\
-  |-- [8dde993](https://github.com/eonterm/eon/commit/8dde993e5953468ee19fc57fb907ed228acc5959) · Clarify Stop reservation release after CLI death · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-01\
-  |-- [#12](https://github.com/eonterm/eon/pull/12) · Keep one latest release runtime pin per platform · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-11-19\
-  |-- [#11](https://github.com/eonterm/eon/pull/11) · fix(test): pin harness tools and remove Orbit FHS assumptions · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-11-18\
-  |-- [more PRs...](https://github.com/eonterm/eon/pulls?q=is%3Apr+author%3Abioinformatist+is%3Amerged)\
-  '-- [repository history...](https://github.com/eonterm/eon/commits)
 - [boquila/montgomery](https://github.com/boquila/montgomery)\
   |-- [#18](https://github.com/boquila/montgomery/pull/18) · Disable Vulkan backend selection on wasm32 · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-11-23\
   |-- [7938161](https://github.com/boquila/montgomery/commit/793816147307a13d8be64aba190b1307131c514e) · Disable Vulkan backend selection on wasm32 (#18) · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-11-23\
@@ -42,7 +42,7 @@
       '-- [more PRs...](https://github.com/Yazelix/nova/pulls?q=is%3Apr+author%3Abioinformatist+is%3Amerged)
 - [stablyai/orca#7764](https://github.com/stablyai/orca/pull/7764) · Fix SSH fallback worktree paths for origin/main · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-07-24
 
-_Last updated: 2026-12-27 18:02 UTC_
+_Last updated: 2026-12-28 06:19 UTC_
 _Rendered by [recent-merged-pr](https://github.com/bioinformatist/recent-merged-pr)._
 <!-- RECENT_PRS_END -->
 
