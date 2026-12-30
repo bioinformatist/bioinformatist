@@ -4,12 +4,12 @@
 
 <!-- RECENT_PRS_START -->
 - [yuankunzhang/charming](https://github.com/yuankunzhang/charming)\
+  |-- [#243](https://github.com/yuankunzhang/charming/pull/243) · docs: explain how to preserve selection when reordering data · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-12-30\
+  |-- [1ce37eb](https://github.com/yuankunzhang/charming/commit/1ce37eb9777d5b74a8f9b4aad99be554bceea72c) · docs: explain how to preserve selection when reordering data (#243) · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-30\
+  |-- [#242](https://github.com/yuankunzhang/charming/pull/242) · fix!: correct the Pie coordinate system setter and document 0.8 migration · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-12-30\
+  |-- [59dd62d](https://github.com/yuankunzhang/charming/commit/59dd62de5eb6ddd4d90f7c09883c16d20d1d3ba4) · fix!: correct the Pie coordinate system setter and document 0.8 migra… · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-30\
   |-- [6a8f674](https://github.com/yuankunzhang/charming/commit/6a8f674384d142b6d839d88d6652842ac8c78902) · feat: add per-series animation controls to bar, pie, line and scatter… · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-30\
   |-- [#241](https://github.com/yuankunzhang/charming/pull/241) · feat: add per-series animation controls to bar, pie, line and scatter charts · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-12-30\
-  |-- [071c43b](https://github.com/yuankunzhang/charming/commit/071c43b59369acc2aba8319a764f6095026b9ec7) · feat: add selection styles to four series and transitions to line and… · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-29\
-  |-- [#240](https://github.com/yuankunzhang/charming/pull/240) · feat: add selection styles to four series and transitions to line and scatter · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-12-29\
-  |-- [#239](https://github.com/yuankunzhang/charming/pull/239) · Support selection modes and universal transitions for Bar and Pie · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-12-29\
-  |-- [cf0a014](https://github.com/yuankunzhang/charming/commit/cf0a014bc7cb3e4198f5b4ad63deccaadc55c68a) · feat: support selection and universal transitions for bar and pie cha… · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-29\
   |-- [more PRs...](https://github.com/yuankunzhang/charming/pulls?q=is%3Apr+author%3Abioinformatist+is%3Amerged)\
   '-- [repository history...](https://github.com/yuankunzhang/charming/commits)
 - [icyleaf/hypr-input-switcher](https://github.com/icyleaf/hypr-input-switcher)\
@@ -42,7 +42,7 @@
   '-- [repository history...](https://github.com/Yazelix/kinestra/commits)
 - [stablyai/orca#7764](https://github.com/stablyai/orca/pull/7764) · Fix SSH fallback worktree paths for origin/main · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-07-24
 
-_Last updated: 2026-12-30 06:15 UTC_
+_Last updated: 2026-12-30 19:28 UTC_
 _Rendered by [recent-merged-pr](https://github.com/bioinformatist/recent-merged-pr)._
 <!-- RECENT_PRS_END -->
 
