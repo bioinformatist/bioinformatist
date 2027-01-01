@@ -4,12 +4,12 @@
 
 <!-- RECENT_PRS_START -->
 - [yuankunzhang/charming](https://github.com/yuankunzhang/charming)\
+  |-- [e19fb2a](https://github.com/yuankunzhang/charming/commit/e19fb2a61b2eae796d8d388cac64bf0901ecf883) · chore: prepare Charming 0.8.0 (#250) · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2027-01-01\
+  |-- [#250](https://github.com/yuankunzhang/charming/pull/250) · chore: prepare Charming 0.8.0 · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2027-01-01\
   |-- [2c5a783](https://github.com/yuankunzhang/charming/commit/2c5a78392cc5bd452ff90455675f7e513859bab4) · docs: handle direct and batched datazoom events in WASM (#249) · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-31\
   |-- [#249](https://github.com/yuankunzhang/charming/pull/249) · docs: handle direct and batched datazoom events in WASM · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-12-31\
   |-- [#248](https://github.com/yuankunzhang/charming/pull/248) · feat: add silent, z and zlevel to Bar · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-12-31\
   |-- [66fa815](https://github.com/yuankunzhang/charming/commit/66fa8158e6b58483133552397cf24dd0218607f1) · feat: add silent, z and zlevel to Bar (#248) · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-31\
-  |-- [#244](https://github.com/yuankunzhang/charming/pull/244) · docs: clarify rendering features and the WASM chart lifecycle for 0.8 · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-12-31\
-  |-- [31404c0](https://github.com/yuankunzhang/charming/commit/31404c00fedac29b81826dd53520bc09b389b4f2) · docs: clarify rendering features and the WASM chart lifecycle for 0.8… · <img alt="Commit" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/commit.svg" width="16" height="16"> 2026-12-31\
   |-- [more PRs...](https://github.com/yuankunzhang/charming/pulls?q=is%3Apr+author%3Abioinformatist+is%3Amerged)\
   '-- [repository history...](https://github.com/yuankunzhang/charming/commits)
 - [icyleaf/hypr-input-switcher](https://github.com/icyleaf/hypr-input-switcher)\
@@ -42,7 +42,7 @@
   '-- [repository history...](https://github.com/Yazelix/kinestra/commits)
 - [stablyai/orca#7764](https://github.com/stablyai/orca/pull/7764) · Fix SSH fallback worktree paths for origin/main · <img alt="Merged" src="https://raw.githubusercontent.com/bioinformatist/recent-merged-pr/v1.2.0/assets/merged.svg" width="16" height="16"> 2026-07-24
 
-_Last updated: 2026-12-31 19:48 UTC_
+_Last updated: 2027-01-01 06:48 UTC_
 _Rendered by [recent-merged-pr](https://github.com/bioinformatist/recent-merged-pr)._
 <!-- RECENT_PRS_END -->
 
